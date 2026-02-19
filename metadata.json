@@ -1,0 +1,7 @@
+{
+  "name": "Sola Scriptura! - Bible AI Companion",
+  "description": "An interactive AI Bible study companion focused on scriptural depth, historical context, and personal study management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
